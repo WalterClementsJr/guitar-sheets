@@ -4,11 +4,14 @@ Tabs should ideally in 2-page PDFs.
 PDFs with odd page count should be grouped together, a `zzz` prefix is currently in use.
 
 
+# Build
+
+Requirements: `mutool`.
+
 Build master sheet:
 
 ```sh
-/bin/rm out.pdf
-mutool merge -o out.pdf *.pdf
+make build
 ```
 
 Then move the tabs to `./archive` after merging.
