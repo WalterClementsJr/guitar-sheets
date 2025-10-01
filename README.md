@@ -1,8 +1,7 @@
 # Personal song book
 
-Tabs should ideally in 2-page PDFs.
-PDFs with odd page count should be grouped together, a `zzz` prefix is currently in use.
-
+Tabs are PDFs, ideally have even page count.
+PDFs with odd page count should be grouped together and printed at the back, a `zzz` prefix is in use.
 
 # Build
 
@@ -14,7 +13,7 @@ Build master sheet:
 make build
 ```
 
-Then move the tabs to `./archive` after merging.
+Then run `make archive` to move the tabs to `./printed` after exporting the merge.
 
 # Getting the PDF
 
