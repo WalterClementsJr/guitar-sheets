@@ -1,0 +1,79 @@
+#let chords(s) = [
+  #text(
+    weight: "bold"
+  )[#s]
+]
+
+#text()[== Secrets - OneRepublic]
+
+Chords: *G C Em D*
+
+D DUD DU UD D DU\
+1 & 2 & 3 & 4 &
+
+*[Verse 1]*\
+I need another story\
+Something to get off my chest\
+My life gets kinda boring\
+Need something that I can confess\
+'Til all my sleeves are stained red\
+From all the truth that I've said\
+Come by it honestly I swear\
+Thought you saw me wink, no\
+I've been on the brink, so\
+
+*[Chorus]*\
+Tell me what you want to hear\
+Something that will light those ears\
+I'm sick of all the insincere\
+So I'm gonna give all my secrets away\
+This time\
+Don't need another perfect lie\
+Don't care if critics ever jump in line\
+I'm gonna give all my secrets away\
+\
+*[Verse 2]*\
+My God, amazing how we got this far\
+It's like we're chasing all those stars\
+Who's driving shiny big black cars\
+And every day I see the news\
+All the problems that we could solve\
+And when a situation rises\
+Just write it into an album\
+Send it straight to gold\
+But I don't really like my flow, no\
+
+*[Chorus]*\
+So tell me what you want to hear\
+Something that will light those ears\
+I'm sick of all the insincere\
+So I'm gonna give all my secrets away\
+This time\
+Don't need another perfect lie\
+Don't care if critics ever jump in line\
+I'm gonna give all my secrets away\
+
+*[Bridge]*\
+Ooh\
+Got no reason, got no shame\
+Got no family I can blame\
+Just don't let me disappear\
+I'ma tell you everything\
+
+*[Chorus x 2]* ...
+#colbreak()
+
+== Good Time - Owl City
+
+F C G Am
+#v(2cm)
+== Riptide Chords - Vance Joy
+
+Am G C C
+
+Verse\
+D D  UDUD D  UDU\
+1 & 2 & 3 & 4 &\
+Chorus\
+D DU UDUD DU UDU\
+1 & 2 & 3 & 4 &
