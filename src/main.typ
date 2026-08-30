@@ -1,13 +1,14 @@
-#set text(font: ("Roboto Mono", "Noto Sans CJK JP"), size: 9pt)
-#set par(leading: .6em, spacing: 1.5em)
+#let mainFont = "Noto Sans Mono"
+#set text(font: (mainFont, "Noto Sans CJK JP"), size: 9pt)
+#set par(leading: .6em, spacing: 1.3em)
 #set page(
   paper: "a4",
   margin: (rest: 1.9cm),
   columns: 2,
-  numbering: "1",
+  // numbering: "1",
 )
 #set columns(gutter: 0.1cm)
-#let chords(s) = [#text(weight: "semibold")[#s]]
+#let chords(s) = [#text(weight: "bold")[#s]]
 
 // #outline()
 // #pagebreak()
@@ -32,4 +33,7 @@
 // #pagebreak()
 // #include "10.maroon5.payphone.typ"
 // #pagebreak()
-#include "11.postmalone.circle.typ"
+// #include "11.postmalone.circle.typ"
+
+#include "./12.dreamingchuchu.typ"
+

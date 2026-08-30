@@ -1,7 +1,7 @@
 .PHONY: build
 
 build:
-	/bin/rm out.pdf || exit 0
+	/bin/rm out.pdf
 	mutool merge -o out.pdf *.pdf
 
 archive:

@@ -6,19 +6,29 @@ PDFs with odd page count should be grouped together, a `zzz` prefix is currently
 
 # Build
 
-Requirements: `mutool`.
+Requirements: `mutool`, `typst` (optional), `PDF arranger` (manual updating pages).
 
 Build master sheet:
+
+- put all PDF in root folder
+- run
 
 ```sh
 make build
 ```
 
-Then move the tabs to `./archive` after merging.
+- backup the `output.pdf`,
+- move the PDFs to `./archive` after merging with `make archive`
 
 # Getting the PDF
 
-For the FireShot capture, split to pages with:
+For the FireShot capture, capture the whole tab as an image and split to pages with:
 
-`mutool poster -y 2 input.pdf output.pdf`
+```sh
+mutool convert -o input.png input.pdf
+mutool poster -y 2 input.pdf output.pdf
+```
+
+For `typst`, go to `src` and run `typst compile main.typ`
+
 
